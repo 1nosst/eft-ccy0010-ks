@@ -1,0 +1,3 @@
+mi_ip       = "TU.IP.PUBLICA"        # para limitar SSH a /32
+db_password = "CAMBIAR_POR_CLAVE"    # nunca subir el valor real
+s3_url      = "https://s3-ks-xxxxxx.s3.amazonaws.com"

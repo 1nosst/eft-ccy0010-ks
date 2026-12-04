@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+tfplan
+*.log
+.aws-credentials
+bin/
+
+*.err
+/evidencias/
+/Informe_EFT_CCY0010_KS.pdf
