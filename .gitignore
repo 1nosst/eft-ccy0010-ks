@@ -10,3 +10,7 @@ bin/
 *.err
 /evidencias/
 /Informe_EFT_CCY0010_KS.pdf
+
+monitor.ps1
+prueba-falla.log
+Defensa_*.pptx
